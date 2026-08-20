@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Socket } from 'socket.io-client';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Chess, Move, Square as ChessSquare } from 'chess.js';
+import { Chess, Move } from 'chess.js';
+import type { Square as ChessSquare } from 'chess.js';
 import Square from './Square';
 import Piece from './Piece';
 import MoveHistory from './MoveHistory';
